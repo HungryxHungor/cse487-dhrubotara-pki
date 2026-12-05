@@ -1,0 +1,31 @@
+
+# Private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.p8
+
+# Secrets
+.env
+**/passphrase*
+**/token*
+
+# Private CA directories
+root-ca/private/
+issuing-ca/private/
+
+# Other private keys
+server/*.key
+branches/**/*.key
+report-signer/*.key
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
